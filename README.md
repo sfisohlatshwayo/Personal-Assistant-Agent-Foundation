@@ -40,4 +40,3 @@ The assistant follows an **agent-based architecture**:
 
 This architecture allows the assistant to interpret requests, reason about tasks, and execute actions.
 
-## Project Structure
